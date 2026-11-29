@@ -31,13 +31,21 @@ checks: check
 
 .PHONY: test tests test-ci tests-ci
 test:  ## run the tests
+<<<<<<< before updating
 	cargo llvm-cov nextest --workspace --features finance_enums/capi --cobertura --output-path coverage.xml
+=======
+	cargo llvm-cov nextest --workspace --cobertura --output-path coverage.xml
+>>>>>>> after updating
 
 # alias
 tests: test
 
 coverage:
+<<<<<<< before updating
 	cargo llvm-cov nextest --workspace --features finance_enums/capi --lcov --output-path coverage
+=======
+	cargo llvm-cov nextest --workspace --lcov --output-path coverage
+>>>>>>> after updating
 
 .PHONY: dist publish
 dist:  ## create dist
