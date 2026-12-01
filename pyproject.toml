@@ -292,6 +292,7 @@ name = "_finance_enums"
 manifest = "Cargo.toml"
 destination = "finance_enums/{python_extension_name}"
 links = ["finance_enums"]
+env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
 
 [tool.hatch.build.hooks.hatch-rs.artifacts.library-source-features]
 bundled = ["capi"]
