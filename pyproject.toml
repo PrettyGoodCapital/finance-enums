@@ -291,12 +291,8 @@ install-scheme = "package"
 name = "_finance_enums"
 manifest = "Cargo.toml"
 destination = "finance_enums/{python_extension_name}"
-<<<<<<< before updating
 links = ["finance_enums"]
-=======
-links = ["finance_enums_capi"]
 env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
->>>>>>> after updating
 
 [tool.hatch.build.hooks.hatch-rs.artifacts.library-source-features]
 bundled = ["capi"]
